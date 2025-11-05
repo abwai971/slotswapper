@@ -87,7 +87,6 @@ npm run dev
 
 - Transaction management in SQLite
 - Foreign key constraint handling
-- UI framework migration from Chakra UI to MUI
 - Time zone handling with `toLocaleString()`
 
 ## Commands Summary
